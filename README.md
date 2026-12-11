@@ -91,7 +91,7 @@
 
 > 전기차 충전 수요를 분석해 충전소 입지와 충전기 대수를 결정하는 데이터 기반 의사결정 프로젝트
 
-**링크** [GitHub](https://github.com/jaeui777/ChargeSolution)<br />
+**링크** [ChargeSolution](https://github.com/jaeui777/ChargeSolution)<br />
 **기술** Python
 
 - **입지 선정**: 강남구를 대상으로 충전 수요와 입지 특성을 분석해 충전소 후보지를 선정했습니다.
