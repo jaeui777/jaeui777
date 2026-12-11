@@ -4,7 +4,6 @@
 
 ### 안녕하세요, 안훈석입니다 👋
 
-산업경영공학으로 문제를 정의하고, 코드로 해결책을 완성하는 개발자입니다.
 
 <a href="https://github.com/jaeui777"><img src="https://img.shields.io/badge/GitHub-jaeui777-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
