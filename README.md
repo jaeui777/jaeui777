@@ -11,47 +11,6 @@
 
 <br />
 
-## 👀 About Me
-
-> **"시스템을 바라보는 두 개의 눈"** — 산업공학의 방법론적 사고와 백엔드 기술로 문제를 해결합니다.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🏭 산업경영공학의 눈</b><br />
-      비효율을 숫자로 정의하고 최적의 해법을 설계합니다.<br /><br />
-      <code>문제 정의</code> <code>최적화</code> <code>데이터 분석</code>
-    </td>
-    <td width="50%" valign="top">
-      <b>💻 개발의 눈</b><br />
-      설계한 해법을 실제로 동작하는 시스템으로 완성합니다.<br /><br />
-      <code>시스템 설계</code> <code>백엔드 구현</code> <code>자동화</code>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th width="50%" align="left">🎓 Education</th>
-    <th width="50%" align="left">🏆 Award</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>성결대학교 산업경영공학과</b> · 2021.02 ~ 2027.02 (졸업예정)<br />
-      <b>AI 딥러닝 중심 자바 풀스택 개발과정</b> · 2026.07 ~ 2026.12<br />
-      <sub>성결대학교 산학협력단 · Spring Boot / React / FastAPI / ML·DL / AWS</sub>
-    </td>
-    <td valign="top">
-      2026.12 · 제10회 인공지능 및 데이터 분석 연구 <b>우수상</b><br />
-      2026.12 · 학과 게시판 구성 경진대회 <b>금상</b><br />
-      2026.11 · 졸업작품 전시회 <b>동상</b><br />
-      2025.12 · 제8회 인공지능 및 데이터 분석 연구 <b>은상</b>
-    </td>
-  </tr>
-</table>
-
-<br />
-
 ## 🛠️ Tech Stack
 
 <div align="center">
